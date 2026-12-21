@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Bank Website AI Assistant</title>
+  <style>
+    body { width: 280px; margin: 0; padding: 14px; font: 13px/1.45 system-ui, sans-serif; color: #1f2933; }
+    h1 { font-size: 14px; margin: 0 0 8px; }
+    p { margin: 6px 0; }
+    .site { font-weight: 600; word-break: break-all; }
+    .status { display: flex; align-items: center; gap: 6px; color: #52606d; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: #9aa5b1; }
+    .dot.ok { background: #2f9e44; } .dot.bad { background: #e03131; }
+    button { width: 100%; margin-top: 10px; padding: 8px; border: 0; border-radius: 6px; font: inherit; font-weight: 600; cursor: pointer; background: #1c3d5a; color: #fff; }
+    button.secondary { background: #e4e7eb; color: #1f2933; }
+    button:disabled { opacity: .5; cursor: default; }
+    .hint { color: #7b8794; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h1>Bank Website AI Assistant</h1>
+  <p>Site: <span class="site" id="site">…</span></p>
+  <p class="status"><span class="dot" id="dot"></span><span id="backend">Checking backend…</span></p>
+  <button id="toggle" disabled>…</button>
+  <p class="hint" id="hint"></p>
+  <script src="popup.js"></script>
+</body>
+</html>

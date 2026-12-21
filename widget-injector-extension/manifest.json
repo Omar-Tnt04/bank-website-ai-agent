@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Bank Website AI Assistant",
+  "version": "3.0.0",
+  "description": "Ask questions about any bank website and let the assistant navigate it for you. Enable it per site from the toolbar.",
+  "action": {
+    "default_title": "Bank Website AI Assistant",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["storage", "scripting", "activeTab"],
+  "optional_host_permissions": ["https://*/*", "http://*/*"],
+  "host_permissions": [
+    "http://localhost:5000/*",
+    "http://127.0.0.1:5000/*",
+    "https://*.trycloudflare.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}

@@ -1,0 +1,27 @@
+# runtime / debug output
+logs/
+*.log
+backend-node/.cache/
+backend-node/uploads/
+*.traineddata
+
+# env
+.env
+**/.env
+!.env.example
+
+# Generated per bank by `npm run index:site -- <url>`. Not committed: crawled content belongs
+# to the bank, and each user indexes the sites they want.
+site-context/*
+!site-context/.gitkeep
+
+# dependencies / build
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Loadable extension bundle (rebuilt from widget-agent sources).
+!widget-injector-extension/dist/
+!widget-injector-extension/dist/widget.js
+widget-injector-extension/_metadata/

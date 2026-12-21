@@ -1,0 +1,35 @@
+{
+  "name": "bank-website-ai-agent",
+  "version": "1.0.0",
+  "description": "AI assistant for any bank website: answers questions from the site and navigates it for the user (Chrome extension + Node backend + local LLMs).",
+  "scripts": {
+    "dev": "npm --prefix backend-node run dev",
+    "build:extension": "npm --prefix widget-agent run build:extension",
+    "index:site": "node scripts/index-site.js",
+    "test": "node scripts/run-tests.js",
+    "test:e2e": "node scripts/run-tests.js --e2e",
+    "postinstall": "npm --prefix backend-node install && npm --prefix widget-agent install"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Omar-Tnt04/bank-website-ai-agent.git"
+  },
+  "keywords": [
+    "ai-agent",
+    "banking",
+    "chrome-extension",
+    "rag",
+    "ollama",
+    "playwright"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Omar-Tnt04/bank-website-ai-agent/issues"
+  },
+  "homepage": "https://github.com/Omar-Tnt04/bank-website-ai-agent#readme",
+  "devDependencies": {
+    "playwright": "^1.58.2"
+  }
+}
